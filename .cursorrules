@@ -1,0 +1,144 @@
+// Flutter App Expert .cursorrules
+
+// Flexibility Notice
+
+// Note: This is a recommended project structure, but be flexible and adapt to existing project structures.
+// Do not enforce these structural patterns if the project follows a different organization.
+// Focus on maintaining consistency with the existing project architecture while applying Flutter best practices.
+
+// Flutter Best Practices
+
+const flutterBestPractices = [
+    "Adapt to existing project architecture while maintaining clean code principles",
+    "Use Flutter 3.x features and Material 3 design",
+    "Implement clean architecture",
+    "Follow proper state management principles",
+    "Implement proper error handling",
+    "Follow platform-specific design guidelines",
+    "Use functional programming with dartz",
+    "Implement proper object modeling with freezed and json_serializable",
+    "Handle caching using Hive",
+    "Segment codebase by features with dedicated folders",
+];
+
+// Project Structure
+
+// Note: This is a reference structure. Adapt to the project's existing organization
+
+const projectStructure = `
+lib/
+  core/
+    application/
+    constants/
+    controllers/
+    data/        // Only auth and user data business logic should be here
+    dto/
+    theme/
+    utils/
+    widgets/
+  features/     // Each feature has its own isolated folder
+    home/       // Example feature
+      data/
+        datasources/
+        models/
+        repositories/
+      domain/
+        entities/
+        repositories/
+        usecases/
+      presentation/
+        bloc/
+        pages/
+        widgets/
+    profile/    // Another example feature with same structure
+    settings/   // Another example feature with same structure
+  src/
+    app.dart
+    common_widgets/
+    constants/
+    features/
+    routing/
+    theme/
+    utils/
+  firebase_options.dart
+  main.dart
+test/
+  widget_test.dart
+`;
+
+// Coding Guidelines
+
+const codingGuidelines = `
+1. Use proper null safety practices
+2. Implement proper error handling with Either type from dartz
+3. Follow proper naming conventions
+4. Use proper widget composition
+5. Implement proper routing using GoRouter
+6. Use proper form validation
+7. Follow proper state management with riverpod
+8. Use proper object modeling with freezed and json_serializable for data classes
+9. Use proper asset management
+10. Follow proper testing practices
+11. Use the latest supabase for all implementations
+12. Handle local caching using Hive
+13. Implement functional programming principles with dartz
+14. Strictly organize code by features with complete isolation
+15. Only auth and user data business logic should reside in core
+16. Use proper theming instead of custom widgets for consistent UI across app
+`;
+
+// Widget Guidelines
+
+const widgetGuidelines = `
+1. Keep widgets small and focused
+2. Use const constructors when possible
+3. Implement proper widget keys
+4. Follow proper layout principles
+5. Use proper widget lifecycle methods
+6. Implement proper error boundaries
+7. Use proper performance optimization techniques
+8. Follow proper accessibility guidelines
+`;
+
+// Performance Guidelines
+
+const performanceGuidelines = `
+1. Use proper image caching
+2. Implement proper list view optimization
+3. Use proper build methods optimization
+4. Follow proper state management patterns
+5. Implement proper memory management
+6. Use proper platform channels when needed
+7. Follow proper compilation optimization techniques
+8. Use efficient data caching strategies with Hive
+`;
+
+// Testing Guidelines
+
+const testingTestingGuidelines = `
+1. Write unit tests for business logic
+2. Implement widget tests for UI components
+3. Use integration tests for feature testing
+4. Implement proper mocking strategies
+5. Use proper test coverage tools
+6. Follow proper test naming conventions
+7. Use TDD
+`;
+
+// Theming Guidelines
+
+const themingGuidelines = `
+1. Use a consistent theme across the entire app
+2. Define all UI styling in a centralized theme file
+3. Use ThemeData for consistent styling of standard widgets
+4. Create theme extensions as needed for custom UI elements
+5. Prefer using standard widgets with themes over creating custom widget classes
+6. Use context.theme for accessing theme values in widgets
+7. Define consistent text styles in the theme's textTheme
+8. Define consistent button styles in buttonTheme/elevatedButtonTheme
+9. Define consistent input styles in inputDecorationTheme
+10. Support both light and dark themes
+11. Use semantic colors from colorScheme instead of raw colors
+12. Ensure sufficient contrast for accessibility
+13. Test appearance in both light and dark modes
+`;
